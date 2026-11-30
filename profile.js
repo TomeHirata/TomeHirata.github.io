@@ -1,4 +1,4 @@
-// Public sources and verification limits are documented in README.md.
+// Website content. Run node build.mjs after editing.
 window.researcherProfile = {
   "name": "Tomu Hirata",
   "nativeName": "平田 東夢",
