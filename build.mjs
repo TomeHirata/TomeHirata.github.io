@@ -16,7 +16,7 @@ const papers = items => items.map(a => `<article class="publication">
   <h3>${esc(a.title)}</h3><p class="authors">${authors(a.authors)}</p>
   <div class="paper-links">${a.links.map(link).join('')}</div>
 </article>`).join('\n');
-const timeline = items => items.map(e => `<li><p class="period">${esc(e.period)}</p><div><h3>${esc(e.role)}</h3><p>${esc(e.organization)}</p></div></li>`).join('\n');
+const timeline = items => items.map(e => `<li${e.period ? '' : ' class="undated"'}>${e.period ? `<p class="period">${esc(e.period)}</p>` : ''}<div><h3>${esc(e.role)}</h3><p>${esc(e.organization)}</p></div></li>`).join('\n');
 writeFileSync(new URL('index.html', root), `<!doctype html>
 <html lang="en">
 <head>

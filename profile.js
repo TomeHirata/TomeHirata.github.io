@@ -181,17 +181,14 @@ window.researcherProfile = {
   ],
   "education": [
     {
-      "period": "2023 – 2025",
       "role": "Master of Public Health",
       "organization": "UCL"
     },
     {
-      "period": "2020 – 2022",
       "role": "Master's degree, Information Science and Technology",
       "organization": "The University of Tokyo"
     },
     {
-      "period": "2016 – 2020",
       "role": "Bachelor's degree, Systems Innovation",
       "organization": "The University of Tokyo"
     }

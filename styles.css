@@ -58,3 +58,5 @@ footer > div { max-width: 1180px; padding: 26px 40px; margin: auto; display: fle
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print { .identity { position: static; } .page { padding: 24px 0; gap: 32px; grid-template-columns: 180px 1fr; } .masthead, .skip-link { display: none; } .publication, .timeline li { break-inside: avoid; } }
+
+.timeline li.undated { grid-template-columns: 1fr; }
