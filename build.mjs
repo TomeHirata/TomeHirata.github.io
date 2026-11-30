@@ -22,8 +22,7 @@ writeFileSync(new URL('index.html', root), `<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <meta name="description" content="Tomu Hirata — causal inference, distributional treatment effects, and open-source machine learning software. Publications, experience, and education.">
+  <meta name="description" content="Tomu Hirata — causal inference and treatment effect estimation in experiments with large language models and AI agents.">
   <title>Tomu Hirata | Research</title>
   <link rel="stylesheet" href="styles.css">
 </head>

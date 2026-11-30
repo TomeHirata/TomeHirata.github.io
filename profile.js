@@ -6,7 +6,7 @@ window.researcherProfile = {
   "location": "Tokyo, Japan",
   "bio": [
     "I am a software engineer at Databricks, working on open-source machine learning software including MLflow, DSPy, and Omnigent.",
-    "My research focuses on causal inference and machine learning, particularly efficient estimation of distributional treatment effects in randomized experiments.",
+    "My research focuses on causal inference and machine learning, particularly the estimation of treatment effects in experiments with large language models and AI agents.",
     "I hold a Master of Public Health from UCL and a master's degree in Information Science and Technology from the University of Tokyo."
   ],
   "interests": [
