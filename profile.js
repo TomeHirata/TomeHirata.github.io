@@ -30,6 +30,23 @@ window.researcherProfile = {
   ],
   "publications": [
     {
+      "title": "Efficient Inference for Distributional Treatment Effects with Partially Observed Outcomes",
+      "authors": "Tomu Hirata, Undral Byambadalai, Tatsushi Oka, Shota Yasui",
+      "venue": "ICLR",
+      "year": 2027,
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.35570"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.35570"
+        }
+      ],
+      "status": "Accepted"
+    },
+    {
       "title": "dte_adj: A Python Package for Estimating Distributional Treatment Effects in Randomized Experiments",
       "authors": "Tomu Hirata, Undral Byambadalai, Tatsushi Oka, Shota Yasui",
       "venue": "Journal of Open Source Software, 11(126), 11047",
@@ -103,22 +120,6 @@ window.researcherProfile = {
     }
   ],
   "preprints": [
-    {
-      "title": "Efficient Inference for Distributional Treatment Effects with Partially Observed Outcomes",
-      "authors": "Tomu Hirata, Undral Byambadalai, Tatsushi Oka, Shota Yasui",
-      "venue": "arXiv:2611.35570",
-      "year": 2026,
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2611.35570"
-        },
-        {
-          "label": "PDF",
-          "url": "https://arxiv.org/pdf/2611.35570"
-        }
-      ]
-    },
     {
       "title": "Efficient and Scalable Estimation of Distributional Treatment Effects with Multi-Task Neural Networks",
       "authors": "Tomu Hirata, Undral Byambadalai, Tatsushi Oka, Shota Yasui, Shingo Uto",

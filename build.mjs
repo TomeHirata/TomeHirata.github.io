@@ -12,7 +12,7 @@ const link = ({label, url}) => {
 const authors = s => s.split(p.name).map(esc).join(`<strong>${esc(p.name)}</strong>`);
 const bookAuthors = s => s.split(p.nativeName).map(esc).join(`<strong>${esc(p.nativeName)}</strong>`);
 const papers = items => items.map(a => `<article class="publication">
-  <div class="publication-meta"><span class="venue">${esc(a.venue)}</span><span>${a.year}</span></div>
+  <div class="publication-meta"><span class="venue">${esc(a.venue)}</span><span>${a.year}${a.status ? ` · ${esc(a.status)}` : ''}</span></div>
   <h3>${esc(a.title)}</h3><p class="authors">${authors(a.authors)}</p>
   <div class="paper-links">${a.links.map(link).join('')}</div>
 </article>`).join('\n');
